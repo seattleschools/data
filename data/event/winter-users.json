@@ -101,6 +101,50 @@
           "status": "pending"
         }
       ]
+    },
+    {
+      "userId": "1518491610365562951",
+      "streak": 1,
+      "lastClaimDate": "2026-12-03",
+      "claimedOnce": true,
+      "rewards": [
+        {
+          "id": "1796329842789-82114",
+          "guildId": "1442728968909357067",
+          "claimedDate": "2026-12-03",
+          "streak": 1,
+          "svgFileName": "PremiumHub.svg",
+          "parts": [
+            {
+              "provider": "cdn",
+              "amount": 25
+            }
+          ],
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "userId": "1236134446512472177",
+      "streak": 1,
+      "lastClaimDate": "2026-12-03",
+      "claimedOnce": true,
+      "rewards": [
+        {
+          "id": "1796329902086-73139",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-03",
+          "streak": 1,
+          "svgFileName": "Tundra.svg",
+          "parts": [
+            {
+              "provider": "cdn",
+              "amount": 25
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     }
   ]
 }
