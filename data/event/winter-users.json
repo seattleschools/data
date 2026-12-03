@@ -72,6 +72,28 @@
           "status": "pending"
         }
       ]
+    },
+    {
+      "userId": "1396968931654111293",
+      "streak": 1,
+      "lastClaimDate": "2026-12-03",
+      "claimedOnce": true,
+      "rewards": [
+        {
+          "id": "1796315285327-76248",
+          "guildId": "1442728968909357067",
+          "claimedDate": "2026-12-03",
+          "streak": 1,
+          "svgFileName": "SeaBean.svg",
+          "parts": [
+            {
+              "provider": "cdn",
+              "amount": 25
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     }
   ]
 }
