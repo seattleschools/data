@@ -151,22 +151,7 @@
       "streak": 1,
       "lastClaimDate": "2026-12-03",
       "claimedOnce": true,
-      "rewards": [
-        {
-          "id": "1796331111033-36069",
-          "guildId": "1505701343002886256",
-          "claimedDate": "2026-12-03",
-          "streak": 1,
-          "svgFileName": "Nocturne.svg",
-          "parts": [
-            {
-              "provider": "cdn",
-              "amount": 25
-            }
-          ],
-          "status": "pending"
-        }
-      ]
+      "rewards": []
     }
   ]
 }
