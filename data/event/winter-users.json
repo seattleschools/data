@@ -218,6 +218,28 @@
           "status": "pending"
         }
       ]
+    },
+    {
+      "userId": "1515755103867375716",
+      "streak": 1,
+      "lastClaimDate": "2026-12-03",
+      "claimedOnce": true,
+      "rewards": [
+        {
+          "id": "1796340718549-30959",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-03",
+          "streak": 1,
+          "svgFileName": "PremiumHub.svg",
+          "parts": [
+            {
+              "provider": "cdn",
+              "amount": 25
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     }
   ]
 }
