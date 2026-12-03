@@ -152,6 +152,28 @@
       "lastClaimDate": "2026-12-03",
       "claimedOnce": true,
       "rewards": []
+    },
+    {
+      "userId": "1284248037576937602",
+      "streak": 1,
+      "lastClaimDate": "2026-12-03",
+      "claimedOnce": true,
+      "rewards": [
+        {
+          "id": "1796331953988-31572",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-03",
+          "streak": 1,
+          "svgFileName": "Arctic.svg",
+          "parts": [
+            {
+              "provider": "cdn",
+              "amount": 25
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     }
   ]
 }
