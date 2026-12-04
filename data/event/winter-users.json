@@ -2,10 +2,25 @@
   "users": [
     {
       "userId": "1482047407423230064",
-      "streak": 1,
-      "lastClaimDate": "2026-12-03",
+      "streak": 2,
+      "lastClaimDate": "2026-12-04",
       "claimedOnce": true,
-      "rewards": []
+      "rewards": [
+        {
+          "id": "1796403785491-52998",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-04",
+          "streak": 2,
+          "svgFileName": "gn-math.svg",
+          "parts": [
+            {
+              "provider": "uploadcare",
+              "amount": 40
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     },
     {
       "userId": "1550727900787904560",
