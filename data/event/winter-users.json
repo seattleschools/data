@@ -224,6 +224,28 @@
       "lastClaimDate": null,
       "claimedOnce": false,
       "rewards": []
+    },
+    {
+      "userId": "1340359900102131762",
+      "streak": 1,
+      "lastClaimDate": "2026-12-03",
+      "claimedOnce": true,
+      "rewards": [
+        {
+          "id": "1796354287326-28480",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-03",
+          "streak": 1,
+          "svgFileName": "Tundra.svg",
+          "parts": [
+            {
+              "provider": "cdn",
+              "amount": 25
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     }
   ]
 }
