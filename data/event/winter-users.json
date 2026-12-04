@@ -147,8 +147,8 @@
     },
     {
       "userId": "1062523573341790271",
-      "streak": 1,
-      "lastClaimDate": "2026-12-03",
+      "streak": 2,
+      "lastClaimDate": "2026-12-04",
       "claimedOnce": true,
       "rewards": [
         {
@@ -161,6 +161,20 @@
             {
               "provider": "cdn",
               "amount": 25
+            }
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "1796386058411-94872",
+          "guildId": "1442728968909357067",
+          "claimedDate": "2026-12-04",
+          "streak": 2,
+          "svgFileName": "Tundra.svg",
+          "parts": [
+            {
+              "provider": "uploadcare",
+              "amount": 40
             }
           ],
           "status": "pending"
