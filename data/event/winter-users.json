@@ -34,22 +34,7 @@
       "streak": 1,
       "lastClaimDate": "2026-12-03",
       "claimedOnce": true,
-      "rewards": [
-        {
-          "id": "1796313287504-26718",
-          "guildId": "1442728968909357067",
-          "claimedDate": "2026-12-03",
-          "streak": 1,
-          "svgFileName": "Arctic.svg",
-          "parts": [
-            {
-              "provider": "cdn",
-              "amount": 25
-            }
-          ],
-          "status": "pending"
-        }
-      ]
+      "rewards": []
     },
     {
       "userId": "979133048857722940",
@@ -231,6 +216,13 @@
       "streak": 1,
       "lastClaimDate": "2026-12-03",
       "claimedOnce": true,
+      "rewards": []
+    },
+    {
+      "userId": "1378413886436282458",
+      "streak": 0,
+      "lastClaimDate": null,
+      "claimedOnce": false,
       "rewards": []
     }
   ]
