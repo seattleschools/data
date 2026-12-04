@@ -281,22 +281,7 @@
       "streak": 1,
       "lastClaimDate": "2026-12-04",
       "claimedOnce": true,
-      "rewards": [
-        {
-          "id": "1796408316925-54237",
-          "guildId": "1442728968909357067",
-          "claimedDate": "2026-12-04",
-          "streak": 1,
-          "svgFileName": "gn-math.svg",
-          "parts": [
-            {
-              "provider": "cdn",
-              "amount": 25
-            }
-          ],
-          "status": "pending"
-        }
-      ]
+      "rewards": []
     }
   ]
 }
