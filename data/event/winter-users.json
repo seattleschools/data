@@ -227,8 +227,8 @@
     },
     {
       "userId": "1340359900102131762",
-      "streak": 1,
-      "lastClaimDate": "2026-12-03",
+      "streak": 2,
+      "lastClaimDate": "2026-12-04",
       "claimedOnce": true,
       "rewards": [
         {
@@ -241,6 +241,20 @@
             {
               "provider": "cdn",
               "amount": 25
+            }
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "1796440712609-25361",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-04",
+          "streak": 2,
+          "svgFileName": "Nocturne.svg",
+          "parts": [
+            {
+              "provider": "uploadcare",
+              "amount": 40
             }
           ],
           "status": "pending"
