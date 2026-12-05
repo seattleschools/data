@@ -148,10 +148,25 @@
     },
     {
       "userId": "1454291366715723790",
-      "streak": 2,
-      "lastClaimDate": "2026-12-04",
+      "streak": 3,
+      "lastClaimDate": "2026-12-05",
       "claimedOnce": true,
-      "rewards": []
+      "rewards": [
+        {
+          "id": "1796489104913-73033",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-05",
+          "streak": 3,
+          "svgFileName": "Arctic.svg",
+          "parts": [
+            {
+              "provider": "imagekit",
+              "amount": 55
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     },
     {
       "userId": "1284248037576937602",
