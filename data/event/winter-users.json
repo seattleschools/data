@@ -243,9 +243,24 @@
     {
       "userId": "1325203986864672789",
       "streak": 1,
-      "lastClaimDate": "2026-12-03",
+      "lastClaimDate": "2026-12-05",
       "claimedOnce": true,
-      "rewards": []
+      "rewards": [
+        {
+          "id": "1796509572497-31367",
+          "guildId": "1572429539991359542",
+          "claimedDate": "2026-12-05",
+          "streak": 1,
+          "svgFileName": "c00lkiddtech.svg",
+          "parts": [
+            {
+              "provider": "cdn",
+              "amount": 25
+            }
+          ],
+          "status": "pending"
+        }
+      ]
     },
     {
       "userId": "1378413886436282458",
