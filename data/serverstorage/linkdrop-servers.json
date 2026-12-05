@@ -636,6 +636,13 @@
       "providerPreference": "all",
       "lastDropDate": "2026-12-05",
       "lastHourlyDropKey": "2026-12-05-15"
+    },
+    {
+      "guildId": "1449175911126536275",
+      "channelId": "1578913609449349221",
+      "providerPreference": "all",
+      "lastDropDate": null,
+      "lastHourlyDropKey": null
     }
   ]
 }
