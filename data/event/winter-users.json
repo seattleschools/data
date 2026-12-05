@@ -2,8 +2,8 @@
   "users": [
     {
       "userId": "1482047407423230064",
-      "streak": 2,
-      "lastClaimDate": "2026-12-04",
+      "streak": 3,
+      "lastClaimDate": "2026-12-05",
       "claimedOnce": true,
       "rewards": [
         {
@@ -16,6 +16,20 @@
             {
               "provider": "uploadcare",
               "amount": 40
+            }
+          ],
+          "status": "pending"
+        },
+        {
+          "id": "1796490627470-71564",
+          "guildId": "1505701343002886256",
+          "claimedDate": "2026-12-05",
+          "streak": 3,
+          "svgFileName": "c00lkiddtech.svg",
+          "parts": [
+            {
+              "provider": "imagekit",
+              "amount": 55
             }
           ],
           "status": "pending"
